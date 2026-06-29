@@ -1,0 +1,221 @@
+{
+    "total_items": 119,
+    "items_with_value": 4,
+    "total_inventory_value": 7972.942999999999,
+    "expired_count": 50,
+    "expired_loss_value": 52837.689999999995,
+    "near_expiry_90_count": 0,
+    "near_expiry_90_value": 0.0,
+    "near_expiry_180_count": 0,
+    "near_expiry_180_value": 0.0,
+    "total_3m_sales_units": 18496,
+    "total_3m_revenue": 143257.08999999997,
+    "avg_unit_price": 7.7453011461937695,
+    "total_shortfall_units": 348,
+    "estimated_lost_revenue": 2695.364798875432,
+    "abc_counts_revenue": {
+        "A": 23,
+        "B": 26,
+        "C": 55
+    },
+    "abc_values": {
+        "A": 99799.76,
+        "B": 28859.469999999998,
+        "C": 14597.86
+    },
+    "xyz_counts": {
+        "X": 18,
+        "Y": 30,
+        "Z": 56
+    },
+    "top_product_name": "RAZO 20MG TAB",
+    "top_product_sales": [
+        701,
+        551,
+        640
+    ],
+    "forecast_actual_m3": 640.0,
+    "forecast_sma": 626.0,
+    "forecast_ses": 656.0,
+    "forecast_wma": 596.0,
+    "forecast_holts": 401.0,
+    "mae_sma": 14.0,
+    "mae_ses": 16.0,
+    "mae_wma": 44.0,
+    "mae_holts": 239.0,
+    "best_model": "MAE_SMA",
+    "a_class_items": [
+        {
+            "PRODUCT NAME": "STARIZO-200",
+            "VALUE": 13695.0,
+            "TOTAL_SALES": 0
+        },
+        {
+            "PRODUCT NAME": "NEWMER 1G INJ",
+            "VALUE": 12350.0,
+            "TOTAL_SALES": 39
+        },
+        {
+            "PRODUCT NAME": "MEGAZOLID 600 MG",
+            "VALUE": 10963.14,
+            "TOTAL_SALES": 841
+        },
+        {
+            "PRODUCT NAME": "ZYMOGESIC",
+            "VALUE": 10014.2,
+            "TOTAL_SALES": 948
+        },
+        {
+            "PRODUCT NAME": "RAZO 20MG TAB",
+            "VALUE": 7120.0,
+            "TOTAL_SALES": 1892
+        },
+        {
+            "PRODUCT NAME": "HAPPI 20",
+            "VALUE": 5243.49,
+            "TOTAL_SALES": 778
+        },
+        {
+            "PRODUCT NAME": "PANTOCID 40MG TA",
+            "VALUE": 4617.21,
+            "TOTAL_SALES": 1166
+        },
+        {
+            "PRODUCT NAME": "GABAMAX GOLD CAP",
+            "VALUE": 3910.5,
+            "TOTAL_SALES": 583
+        },
+        {
+            "PRODUCT NAME": "DALACIN C 300 MG",
+            "VALUE": 3273.6,
+            "TOTAL_SALES": 202
+        },
+        {
+            "PRODUCT NAME": "LYMPEDIM 200MG T",
+            "VALUE": 2898.0,
+            "TOTAL_SALES": 631
+        },
+        {
+            "PRODUCT NAME": "URGO CLEAN AG10*",
+            "VALUE": 2574.0,
+            "TOTAL_SALES": 110
+        },
+        {
+            "PRODUCT NAME": "ZINCOVIT TAB",
+            "VALUE": 2369.1,
+            "TOTAL_SALES": 1070
+        },
+        {
+            "PRODUCT NAME": "OMEZ-D",
+            "VALUE": 2284.75,
+            "TOTAL_SALES": 381
+        },
+        {
+            "PRODUCT NAME": "ZERODAL SP",
+            "VALUE": 2168.4,
+            "TOTAL_SALES": 516
+        },
+        {
+            "PRODUCT NAME": "URO START 10*10",
+            "VALUE": 2100.0,
+            "TOTAL_SALES": 107
+        },
+        {
+            "PRODUCT NAME": "PIPZO INJ 4.5GM",
+            "VALUE": 2052.12,
+            "TOTAL_SALES": 30
+        },
+        {
+            "PRODUCT NAME": "AUGMENTIN 625MG",
+            "VALUE": 1966.65,
+            "TOTAL_SALES": 296
+        },
+        {
+            "PRODUCT NAME": "IMAX FCM INJ",
+            "VALUE": 1800.0,
+            "TOTAL_SALES": 1
+        },
+        {
+            "PRODUCT NAME": "SORE -TREAT CREA",
+            "VALUE": 1782.0,
+            "TOTAL_SALES": 2
+        },
+        {
+            "PRODUCT NAME": "HYDROHEAL 15G",
+            "VALUE": 1696.7,
+            "TOTAL_SALES": 29
+        },
+        {
+            "PRODUCT NAME": "DISPERZYME TAB",
+            "VALUE": 1674.4,
+            "TOTAL_SALES": 140
+        },
+        {
+            "PRODUCT NAME": "PREGALIFT NT TAB",
+            "VALUE": 1636.5,
+            "TOTAL_SALES": 289
+        },
+        {
+            "PRODUCT NAME": "HHOMEGA",
+            "VALUE": 1610.0,
+            "TOTAL_SALES": 170
+        }
+    ],
+    "top10_revenue": [
+        {
+            "PRODUCT NAME": "STARIZO-200",
+            "VALUE": 13695.0,
+            "TOTAL_SALES": 0
+        },
+        {
+            "PRODUCT NAME": "NEWMER 1G INJ",
+            "VALUE": 12350.0,
+            "TOTAL_SALES": 39
+        },
+        {
+            "PRODUCT NAME": "MEGAZOLID 600 MG",
+            "VALUE": 10963.14,
+            "TOTAL_SALES": 841
+        },
+        {
+            "PRODUCT NAME": "ZYMOGESIC",
+            "VALUE": 10014.2,
+            "TOTAL_SALES": 948
+        },
+        {
+            "PRODUCT NAME": "RAZO 20MG TAB",
+            "VALUE": 7120.0,
+            "TOTAL_SALES": 1892
+        },
+        {
+            "PRODUCT NAME": "HAPPI 20",
+            "VALUE": 5243.49,
+            "TOTAL_SALES": 778
+        },
+        {
+            "PRODUCT NAME": "PANTOCID 40MG TA",
+            "VALUE": 4617.21,
+            "TOTAL_SALES": 1166
+        },
+        {
+            "PRODUCT NAME": "GABAMAX GOLD CAP",
+            "VALUE": 3910.5,
+            "TOTAL_SALES": 583
+        },
+        {
+            "PRODUCT NAME": "DALACIN C 300 MG",
+            "VALUE": 3273.6,
+            "TOTAL_SALES": 202
+        },
+        {
+            "PRODUCT NAME": "LYMPEDIM 200MG T",
+            "VALUE": 2898.0,
+            "TOTAL_SALES": 631
+        }
+    ],
+    "overstock_critical": 14,
+    "overstock_moderate": 20,
+    "adequate_stock": 39,
+    "understocked": 24,
+    "total_financial_risk": 55533.054798875426
+}
